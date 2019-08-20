@@ -18,7 +18,7 @@ Each city contains four buttons:
 
 * **Homeless:** shows placemarks of all the homeless from that city and goes you to a page with a list of all the city homeless. In this page, for each name you have the option to see a bubble with information on the Liquid Galaxy and to orbit.
 
-* **Donors:**shows placemarks of all the donors from that city and goes you to a page with a list of all the city donors. In this page, for each name you have the option to see a bubble with information on the Liquid Galaxy and to orbit.
+* **Donors:** shows placemarks of all the donors from that city and goes you to a page with a list of all the city donors. In this page, for each name you have the option to see a bubble with information on the Liquid Galaxy and to orbit.
 
 * **Volunteers:** shows placemarks of all the volunteers from that city and goes you to a page with a list of all the city volunteers. In this page, for each name you have the option to see a bubble with information on the Liquid Galaxy and to orbit.
 
