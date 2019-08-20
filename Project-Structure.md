@@ -26,6 +26,32 @@ Each city contains four buttons:
 
 ### Screenshots
 
+**HOME PAGE**
+
+![Screenshot from 2019-08-20 23-52-09](https://user-images.githubusercontent.com/36296848/63387562-048f5300-c3a6-11e9-81c8-e388ba4057fe.png)
+
+
+**ABOUT PAGE**
+
+![Screenshot from 2019-08-20 23-52-21](https://user-images.githubusercontent.com/36296848/63387560-03f6bc80-c3a6-11e9-965a-e280fec191b7.png)
+
+
+**CITIES PAGE**
+
+![Screenshot from 2019-08-20 23-52-17](https://user-images.githubusercontent.com/36296848/63387561-048f5300-c3a6-11e9-8d42-83aa62d312c5.png)
+
+
+**CITY PAGE**
+![Screenshot from 2019-08-20 23-52-33](https://user-images.githubusercontent.com/36296848/63387558-03f6bc80-c3a6-11e9-9c90-447e8e21e692.png)
+
+
+**DETAILS PAGE**
+
+![Screenshot from 2019-08-20 23-52-39](https://user-images.githubusercontent.com/36296848/63387557-03f6bc80-c3a6-11e9-8575-0fa261caead3.png)
+
+
+
+
 
 
 
